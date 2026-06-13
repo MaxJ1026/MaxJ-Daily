@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日热点报告 · 2026年6月12日</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Georgia,serif');
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#fbfaf6;--surface:#fff;--border:#d6d0c4;--border-light:#e8e3d7;
+    --text:#1a1a1a;--text2:#555;--text3:#888;--accent:#c41230;--accent2:#8b0000;
+    --link:#1a5276;--tag-bg:#fef3e8;--tag-text:#c41230;
+    --radius:0;--shadow:0 1px 4px rgba(0,0,0,0.06);
+    --font-display:'Noto Serif SC',Georgia,'Times New Roman',serif;
+    --font-body:'Noto Sans SC',-apple-system,sans-serif;
+  }
+  body{background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.8;-webkit-font-smoothing:antialiased;}
+  .masthead{background:var(--surface);border-bottom:3px double var(--text);padding:28px 24px 20px;text-align:center}
+  .masthead .tagline{font-family:var(--font-display);font-size:11px;letter-spacing:0.35em;text-transform:uppercase;color:var(--text3);margin-bottom:12px}
+  .masthead h1{font-family:var(--font-display);font-size:clamp(32px,5vw,56px);font-weight:900;letter-spacing:-0.01em;line-height:1.1;margin:8px 0}
+  .masthead .dateline{font-family:var(--font-display);font-size:13px;color:var(--text3);text-transform:uppercase;letter-spacing:0.2em;padding-top:12px;border-top:1px solid var(--border)}
+  .masthead .dateline span{color:var(--accent)}
+  .nav-bar{position:sticky;top:0;z-index:100;background:var(--surface);border-bottom:1px solid var(--text);padding:0 24px;display:flex;flex-wrap:wrap;justify-content:center;gap:0}
+  .nav-bar a{font-family:var(--font-display);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--text2);text-decoration:none;padding:10px 14px;transition:color 0.2s;border-right:1px solid var(--border-light)}
+  .nav-bar a:last-child{border-right:none}
+  .nav-bar a:hover{color:var(--accent)}
+  .nav-bar a.section-break{border-left:2px solid var(--accent);margin-left:8px;padding-left:18px;color:var(--accent);font-weight:700}
+  .container{max-width:1100px;margin:0 auto;padding:40px 24px}
+  .part-header{font-family:var(--font-display);font-size:14px;letter-spacing:0.3em;text-transform:uppercase;color:var(--accent);text-align:center;margin:48px 0 32px;padding:16px 0;border-top:2px solid var(--text);border-bottom:1px solid var(--border);}
+  .sub-part-label{font-family:var(--font-display);font-size:22px;font-weight:700;margin:40px 0 20px;padding-bottom:8px;border-bottom:3px solid var(--text);display:flex;align-items:baseline;gap:12px}
+  .sub-part-label .icon{font-size:28px}
+  .sub-part-label .count{font-size:13px;font-weight:400;color:var(--text3);letter-spacing:0.05em}
+  .section-label{font-family:var(--font-display);font-size:15px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin:28px 0 16px;padding-left:12px;border-left:4px solid var(--accent)}
+  .cards{display:grid;grid-template-columns:1fr;gap:20px;margin-bottom:8px}
+  .card{background:var(--surface);border:1px solid var(--border);display:grid;grid-template-columns:1fr 200px;gap:0;transition:box-shadow 0.2s;position:relative;overflow:hidden}
+  .card:hover{box-shadow:0 2px 12px rgba(0,0,0,0.08)}
+  .card .rank{position:absolute;top:0;left:0;background:var(--accent);color:#fff;font-family:var(--font-display);font-size:13px;font-weight:700;padding:4px 10px;z-index:2}
+  .card .rank.r2{background:#c41230cc}
+  .card .rank.r3{background:#c4123099}
+  .card-body{padding:20px 24px;display:flex;flex-direction:column;justify-content:center}
+  .card-body h3{font-family:var(--font-display);font-size:17px;font-weight:700;line-height:1.45;margin-bottom:10px}
+  .card-body h3 a{color:var(--text);text-decoration:none;transition:color 0.2s}
+  .card-body h3 a:hover{color:var(--accent)}
+  .card-body .summary{font-size:14px;color:var(--text2);line-height:1.75;margin-bottom:12px}
+  .card-body .meta{font-size:11px;color:var(--text3);font-family:var(--font-display);letter-spacing:0.05em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .card-body .meta a{color:var(--link);text-decoration:none}
+  .card-body .meta a:hover{text-decoration:underline}
+  .tag{display:inline-block;font-size:10px;padding:2px 7px;background:var(--tag-bg);color:var(--tag-text);font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+  .card-img{background:linear-gradient(135deg,#f5f0e8,#e8e0d0,#f0ebe0,#e0d8c8);display:flex;align-items:center;justify-content:center;font-size:48px;position:relative;overflow:hidden;min-height:160px}
+  .card-img::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,transparent 50%,rgba(0,0,0,0.03));}
+  .card-img .source-label{position:absolute;bottom:8px;right:12px;font-size:9px;color:var(--text3);font-family:var(--font-display);letter-spacing:0.1em;text-transform:uppercase;z-index:1}
+  footer{background:var(--surface);border-top:3px double var(--text);padding:32px 24px;text-align:center;margin-top:48px}
+  footer p{font-family:var(--font-display);font-size:12px;color:var(--text3);letter-spacing:0.05em}
+  footer span{color:var(--accent);font-weight:700}
+  @media(max-width:768px){
+    .card{grid-template-columns:1fr}
+    .card-img{min-height:120px;order:-1}
+    .container{padding:16px 12px}
+    .nav-bar a{font-size:10px;padding:8px 10px}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="tagline">The Daily Briefing</div>
+  <h1>每日热点报告</h1>
+  <div class="dateline"><span>2026年6月12日</span> · 星期五 · Vol. I, No. 1 · 共 128 条</div>
+</header>
+
+<nav class="nav-bar">
+  <a href="#global">全球</a>
+  <a href="#china">中国</a>
+  <a href="#science" class="section-break">科学研究</a>
+  <a href="#clinical">临床医学</a>
+  <a href="#ortho">关节外科</a>
+</nav>
+
+<div class="container">
+
+<!-- ===== PART 1: 全球视野 ===== -->
+<div class="part-header">第一部分 · 全球视野</div>
+
+<!-- === GLOBAL === -->
+<div class="sub-part-label" id="global"><span class="icon">🌐</span> 全球 <span class="count">· GLOBAL</span></div>
+
+<!-- 政治 -->
+<div class="section-label">政治</div>
+<div class="cards">
+
+<div class="card">
+  <div class="rank">1</div>
+  <div class="card-body">
+    <h3><a href="https://www.cbc.ca/news/politics/g7-leaders-carney-2026-9.7230802" target="_blank">G7峰会即将在法国依云召开，中东危机与乌克兰问题主导议程</a><span class="tag">焦点</span></h3>
+    <div class="summary">6月15日至17日，七国集团峰会在法国依云莱班举行。马克龙主持，核心议题为美伊冲突与乌克兰危机。日本首相高市早苗、加拿大总理卡尼确认出席，泽连斯基受邀于17日共进午餐。值得关注的是，G7拟连续第二年放弃发表首脑联合宣言，改以分领域联合声明代替，以避免暴露内部分歧。马克龙煞费苦心安排凡尔赛宫晚宴笼络特朗普，白宫草坪甚至为特朗普80岁生日搭建UFC格斗竞技场。沙特、阿联酋、卡塔尔、埃及等中东国家受邀参与，巴西、印度、肯尼亚、韩国也参与发展议题讨论。关键矿产供应链多元化预计是成果最实质的领域，AI治理重心从"建设型"转向"安全防御型"。</div>
+    <div class="meta">热度：★★★★★ · 来源：<a href="https://www.cbc.ca/news/politics/g7-leaders-carney-2026-9.7230802" target="_blank">CBC News</a>、<a href="https://china.kyodonews.net/articles/-/11558" target="_blank">共同社</a></div>
+  </div>
+  <div class="card-img">🏛️<div class="source-label">G7 Summit</div></div>
+</div>
+
+<div class="card">
+  <div class="rank r2">2</div>
+  <div class="card-body">
+    <h3><a href="http://big5.china.com.cn/gate/big5/news.china.com.cn/2026-06/12/content_118545573.shtml" target="_blank">美伊冲突戏剧转折：特朗普取消打击，称达成"谅解备忘录"</a><span class="tag">焦点</span></h3>
+    <div class="summary">6月11日，特朗普在社交媒体宣布将进行"猛烈打击"并计划占领伊朗哈尔克岛，但数小时后又称已取消打击行动，表示与伊朗达成"强有力的谅解备忘录"，可能于周末在欧洲签署。然而伊朗外交部发言人随即否认，称"尚未就伊美协议达成最终结论"。核心博弈焦点包括伊朗核问题（美方要求完全放弃铀浓缩，伊朗拒绝）、霍尔木兹海峡控制权（伊朗坚持完全掌控，拒绝美国"共同管控"方案）。6月7日伊朗对以色列发动大规模导弹打击并攻击中东美军基地，8日以色列空袭伊朗，布伦特原油一度触及96.47美元/桶。美以空袭已造成至少3,461名伊朗人丧生，含236名儿童。</div>
+    <div class="meta">热度：★★★★★ · 来源：<a href="http://big5.china.com.cn/gate/big5/news.china.com.cn/2026-06/12/content_118545573.shtml" target="_blank">中国网</a>、<a href="https://m.gmw.cn/2026-06/12/content_1304493854.htm" target="_blank">光明网</a></div>
+  </div>
+  <div class="card-img">⚡<div class="source-label">US-Iran Crisis</div></div>
+</div>
+
+<div class="card">
+  <div class="rank r3">3</div>
+  <div class="card-body">
+    <h3><a href="http://www.hunantoday.cn/news/xhn/202606/32884915.html" target="_blank">六国联合制裁以色列定居者，美以矛盾空前公开化</a></h3>
+    <div class="summary">6月9日，英国、法国、澳大利亚、新西兰、加拿大、挪威六国协同行动，制裁在约旦河西岸参与暴力袭击巴勒斯坦平民的犹太定居者。法国禁止以色列财政部长斯莫特里赫及25名相关人员入境——这是一个月内法国第二次禁止以色列高官入境。英国首次在官方海外商业指引中明确建议企业避免在以色列定居点开展经济活动。联合国报告显示截至2026年5月已记录800余起定居者袭击事件。与此同时，美以关系出现历史性裂痕：Axios披露6月1日通话中特朗普对内塔尼亚胡"脏话连篇"，称其"疯了"、说所有人"憎恨以色列"。特朗普公开表示"不确定内塔尼亚胡今年是否会寻求连任"。</div>
+    <div class="meta">热度：★★★★★ · 来源：<a href="http://www.hunantoday.cn/news/xhn/202606/32884915.html" target="_blank">湖南日报</a>、Axios</div>
+  </div>
+  <div class="card-img">🏛️<div class="source-label">Middle East</div></div>
+</div>
+
+<div class="card">
+  <div class="rank" style="background:#c4123099">4</div>
+  <div class="card-body">
+    <h3><a href="https://mkan.china.com/article/6049801.html" target="_blank">马克龙主持G7与中国视频通话，日本反对；中欧外交摩擦升温</a></h3>
+    <div class="summary">马克龙计划主持G7与中国之间的视频通话讨论"全球贸易失衡问题"，中国副总理张国清视频参加预备会。日本表态不许中国参会，马克龙退而求其次。与此同时，中国突然取消了两场与欧盟的外交会议（数字经济对话、副秘书长级会晤），疑与6月18-19日欧盟理事会将讨论对华贸易逆差措施有关。中欧在贸易、供应链等议题上的博弈日趋复杂。在中东乱局与美欧贸易摩擦背景下，中国客观上获得战略缓冲空间，欧洲对华更倾向"去风险"而非"脱钩断链"。</div>
+    <div class="meta">热度：★★★★☆ · 来源：<a href="https://mkan.china.com/article/6049801.html" target="_blank">中华网</a>、综合外媒</div>
+  </div>
+  <div class="card-img">🌏<div class="source-label">G7-China</div></div>
+</div>
+
+<div class="card">
+  <div class="rank" style="background:#c4123099">5</div>
+  <div class="card-body">
+    <h3>伊朗对以色列发动大规模导弹打击，国际社会反应急剧分化</h3>
+    <div class="summary">6月7日，伊朗向以色列发射大规模导弹并攻击中东地区美军基地。以色列8日发动空袭报复。国际油价应声暴涨。联合国秘书长古特雷斯紧急呼吁恢复人道准入，以色列宣布关闭进出加沙的凯雷姆沙洛姆口岸和拉法口岸。世界各国反应急剧分化：美英法谴责伊朗，中俄呼吁克制，海湾国家态度微妙。这场冲突使霍尔木兹海峡这一全球石油运输咽喉陷入实质关闭，持续时间已超14周。伊朗还宣布启动《霍尔木兹海峡环境服务收费条例》制定工作，拟对过往船舶征收常态化"通行费"。</div>
+    <div class="meta">热度：★★★★☆ · 来源：New Age BD、综合外媒</div>
+  </div>
+  <div class="card-img">💥<div class="source-label">Iran-Israel</div></div>
+</div>
+
+<div class="card">
+  <div class="rank" style="background:#c4123099">6</div>
+  <div class="card-body">
+    <h3>高市早苗出访英意出席G7，日本加速军事正常化进程</h3>
+    <div class="summary">日本首相高市早苗6月13-18日访问英国和意大利并出席G7峰会，此前与特朗普通话聚焦伊朗局势。日本同步在东京都小笠原诸岛的南鸟岛部署导弹发射装置，2026年版《防卫白皮书》概要披露渲染所谓"周边安全威胁"。日方还单方面与菲律宾启动中国台湾岛以东海域专属经济区与大陆架划界谈判，并将日菲关系升格为"全面战略伙伴关系"，推进《军事情报保护协定》谈判，加快向菲律宾移交"阿武隈"级护卫舰和TC-90巡逻机等武器装备。</div>
+    <div class="meta">热度：★★★★☆ · 来源：共同社、综合外媒</div>
+  </div>
+  <div class="card-img">🇯🇵<div class="source-label">Japan</div></div>
+</div>
+
+<div class="card">
+  <div class="rank" style="background:#c4123099">7</div>
+  <div class="card-body">
+    <h3><a href="http://world-app.people.cn/n1/2026/0609/c1002-40736980.html" target="_blank">联合国六月气候会议（SB64）在德国波恩开幕</a></h3>
+    <div class="summary">联合国六月气候会议聚焦气候韧性与气候融资议题。中东能源危机加剧了各国对化石燃料依赖的担忧，气候谈判面临新挑战。发展中国家呼吁发达国家兑现每年1000亿美元气候融资承诺。中国代表团提出"全球气候韧性伙伴关系"倡议。会议将持续至6月18日，为今年底的气候峰会做准备。</div>
+    <div class="meta">热度：★★★☆☆ · 来源：<a href="http://world-app.people.cn/n1/2026/0609/c1002-40736980.html" target="_blank">人民网</a></div>
+  </div>
+  <div class="card-img">🌱<div class="source-label">Climate</div></div>
+</div>
+
+<div class="card">
+  <div class="rank" style="background:#c4123099">8</div>
+  <div class="card-body">
+    <h3>特朗普威胁中国"若向伊朗提供武器将面临大麻烦"</h3>
+    <div class="summary">面对国内中期选举压力和油价飙升引发的民意反弹，特朗普将矛头转向中国。3月他还要求中国派军舰赴霍尔木兹海峡护航，6月转而威胁中国停止与伊朗的"任何军事合作"。分析人士认为此举主要是政治作秀——既转移国内对油价和通胀的不满，又为G7峰会上的涉华议题造势。中方回应称：中国始终是中东和平的建设者，反对任何无端指责和单边制裁。</div>
+    <div class="meta">热度：★★★☆☆ · 来源：综合外媒</div>
+  </div>
+  <div class="card-img">📢<div class="source-label">US-China</div></div>
+</div>
+
+<div class="card">
+  <div class="rank" style="background:#c4123099">9</div>
+  <div class="card-body">
+    <h3>美媒称美伊接近下周签署协议，瑞士日内瓦或为签署地</h3>
+    <div class="summary">彭博社6月12日报道，美伊"接近"在G7峰会前后签署协议，可能以谅解备忘录形式。4月8日曾达成两周临时停火但至今未正式签署，4月11-12日美副总统万斯与伊朗议长卡利巴夫在伊斯兰堡谈判21小时后破裂。瑞士日内瓦被列为潜在签署地点。若协议达成，将是特朗普政府中东政策的重大转折。但鉴于此前多次反复，各方对协议前景持谨慎态度。</div>
+    <div class="meta">热度：★★★☆☆ · 来源：<a href="https://m.gmw.cn/2026-06/12/content_1304493854.htm" target="_blank">光明网</a>、彭博社</div>
+  </div>
+  <div class="card-img">🤝<div class="source-label">Diplomacy</div></div>
+</div>
+
+<div class="card">
+  <div class="rank" style="background:#c4123099">10</div>
+  <div class="card-body">
+    <h3>G7涉华议题前瞻：全面对抗化概率低，关键矿产和AI成焦点</h3>
+    <div class="summary">中泰证券6月6日报告研判，G7峰会对中国出现"全面对抗化"表述的概率较低，但中长期中国仍是经济安全、关键矿产、产能等议题的核心对象。2025年中国对G7出口占比已降至24.6%（较2017年下降逾10个百分点），客观上降低了对G7市场的依赖。市场预判关键矿产/有色板块、AI/信创/网络安全板块将受益于G7供应链多元化叙事。</div>
+    <div class="meta">热度：★★★☆☆ · 来源：中泰证券</div>
+  </div>
+  <div class="card-img">📊<div class="source-label">Analysis</div></div>
+</div>
+
+</div>
+
+<!-- 经济 -->
+<div class="section-label">经济</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://www.worldbank.org/en/news/press-release/2026/06/11/global-economic-prospects-june-2026-press-release" target="_blank">世界银行下调2026年全球增长预期至2.5%，为疫情以来最低</a><span class="tag">焦点</span></h3>
+<div class="summary">6月11日，世界银行发布最新《全球经济展望》，将2026年全球GDP增速预测从2.9%下调至2.5%，为新冠疫情以来最低水平。三分之二经济体被降级。中东冲突是核心驱动因素——霍尔木兹海峡关闭14周，全球日均损失1,280万桶石油供应，累计超过12亿桶。世行同时发布最坏情景预警：若能源中断恶化并伴随金融市场压力，全球增速可能暴跌至1.3%；全球通胀率升至4.4%，严重情景逼近6%。世行已动员500至1,000亿美元紧急支持受影响的发展中国家。中东和北非受冲击最重，海湾国家增速从3.9%骤降至接近零。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.worldbank.org/en/news/press-release/2026/06/11/global-economic-prospects-june-2026-press-release" target="_blank">World Bank</a></div>
+</div><div class="card-img">📉<div class="source-label">World Bank</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3><a href="https://www.21jingji.com/article/20260612/herald/e57eef2387c01e9f28031bea365f831f.html" target="_blank">欧央行打响G7加息第一枪：全球央行被迫重返紧缩</a><span class="tag">焦点</span></h3>
+<div class="summary">6月11日，欧洲央行宣布加息25个基点至2.25%，为2023年以来首次加息，打响G7国家"第一枪"。同日澳大利亚联储加息25个基点至4.1%，印尼央行6月9日跟进加息。日本央行加息箭在弦上，拟在总裁缺席情况下将利率上调至1%，极为罕见。美联储5月CPI高企后年内加息25个基点概率升至约43%。德意志银行预测欧洲央行今夏将被迫加息50个基点。全球长端利率飙升：美国10年期国债收益率和日本30年期国债利率均创1999年来新高。此前市场预期的2026年降息周期已全面搁浅。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.21jingji.com/article/20260612/herald/e57eef2387c01e9f28031bea365f831f.html" target="_blank">21经济网</a>、Deutsche Bank</div>
+</div><div class="card-img">🏦<div class="source-label">Central Banks</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3><a href="https://www.wenweipo.com/a/202606/09/AP6a272368e4b0b49ad1be8f8d.html" target="_blank">布伦特原油基准94美元/桶，通胀全面升温，全球经济陷"三高"循环</a></h3>
+<div class="summary">世界银行基准预测布伦特原油2026年均价94美元/桶，较2025年涨36%。若海峡持续关闭至Q3，油价可能飙至115至150美元。全球通胀率预计升至4%（2025年为3.3%）。美国5月CPI创三年新高，PCE物价指数同比3.8%。欧元区5月CPI同比3.2%创2023年9月以来最高。发展中国家通胀率平均达5.1%。《工商时报》指出全球经济陷入"高通胀+高利率+高债务"的"三高"自我强化闭环——三者互为因果，政策制定者在控通胀、防硬着陆、减债务三者之间走钢丝。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.wenweipo.com/a/202606/09/AP6a272368e4b0b49ad1be8f8d.html" target="_blank">香港文汇网</a>、<a href="https://readers.ctee.com.tw/cm/20260606/a02aa2/1400376/share" target="_blank">工商时报</a></div>
+</div><div class="card-img">🛢️<div class="source-label">Oil Crisis</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>OECD警告：中东冲突可能将全球经济推入衰退，欧洲首当其冲</h3>
+<div class="summary">OECD 6月3日发布报告警告，若冲突延续至2027年，部分国家将出现绝对经济衰退。全球通胀可能额外增加0.4个百分点（2026年）和1.3个百分点（2027年）。欧元区增速预计仅0.5%至0.8%，已"处于技术性衰退边缘"。日本增速被大幅下调至0.6%至0.7%，受能源进口成本飙升重创。发展中国家（除中国和印度外）面临"失去的十年"——近10年人均收入无实质进展。施罗德将全球增长预测下调0.4个百分点至2.5%。惠誉下调至2.4%。</div>
+<div class="meta">热度：★★★★☆ · 来源：OECD、Schroders、Fitch</div>
+</div><div class="card-img">⚠️<div class="source-label">Recession Risk</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>美国对14个经济体加征10%关税，全球贸易保护主义系统性升级</h3>
+<div class="summary">美国对包括台湾在内的14个经济体加征10%关税，波及亚洲制造业密集经济体。同步尝试以"强迫劳动"为由对60国加征12.5%新关税（遭强烈反对，落地概率有限）。美国贸易代表承诺遵守美欧日15%关税上限，对中国的301调查结果可能近期公布。贸易扰动加速全球供应链去风险化重组，部分产业链向低关税地区转移。美联储5月非农数据大超预期（17.2万 vs 预期8.5万），但纳指当日仍暴跌4.18%，市场对加息担忧重新成为交易主线。</div>
+<div class="meta">热度：★★★★☆ · 来源：综合财经媒体</div>
+</div><div class="card-img">🏭<div class="source-label">Trade War</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3><a href="https://cn.weforum.org/stories/2026/06/summer-davos-2026-what-to-expect-in-dalian-china-cn/" target="_blank">夏季达沃斯即将召开，近九成经济学家预期全球增长放缓</a></h3>
+<div class="summary">2026年6月23日至25日，世界经济论坛第十七届新领军者年会（夏季达沃斯）在中国大连举行，主题为"规模化创新"。五大议题：贸易转型、中国经济展望、实体经济中技术发展、下一代就业、能源转型竞争力。近九成首席经济学家预期未来一年全球经济增长放缓，94%预计通胀持续走高。中国一季度GDP增速5.0%获上修至4.6%，成为全球少数逆势亮点。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://cn.weforum.org/stories/2026/06/summer-davos-2026-what-to-expect-in-dalian-china-cn/" target="_blank">世界经济论坛</a></div>
+</div><div class="card-img">🏔️<div class="source-label">Davos</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">7</div>
+<div class="card-body">
+<h3><a href="https://www.workercn.cn/papers/grrb/2026/06/10/8/news-4.html" target="_blank">伊朗拟对霍尔木兹海峡征收常态化通行费，全球航运成本面临永久性抬升</a></h3>
+<div class="summary">伊朗已启动《霍尔木兹海峡环境服务收费条例》草案制定工作，拟将免费通行改为常态化征费。若落地，全球航运和能源成本将系统性永久抬高。即使海峡恢复通行，全球经济修复过程也将漫长，分析人士指出这场冲突的深远影响可能持续至2030年。化肥、化工原料、运输燃油等价格随之飙升，成本压力向制造业、农业、服务业全链条传导。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.workercn.cn/papers/grrb/2026/06/10/8/news-4.html" target="_blank">工人日报</a></div>
+</div><div class="card-img">🚢<div class="source-label">Shipping</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">8</div>
+<div class="card-body">
+<h3>德意志银行描绘"1999遇1990"宏观图景：AI乐观撞上石油冲击</h3>
+<div class="summary">德银最新报告将当前宏观环境比作"1999年（AI科技繁荣）与1990年（石油危机）的碰撞"。AI投资热潮拉动芯片、光纤等价格上涨，形成新型需求侧拉动力；而石油冲击则从供给侧推高全面通胀。美联储新任主席Kevin Warsh面临严峻考验——内部严重分化：达拉斯联储Logan主张加息，纽约联储Williams和旧金山联储Daly认为利率合适。市场预期2026年全年维持利率不变，2027年才可能降息。</div>
+<div class="meta">热度：★★★☆☆ · 来源：Deutsche Bank World Outlook</div>
+</div><div class="card-img">⚡<div class="source-label">Deutsche Bank</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">9</div>
+<div class="card-body">
+<h3>全球供应链加速重构：中东乱局叠加AI需求重塑产业链版图</h3>
+<div class="summary">能源咽喉受制与AI需求拉升形成双重挤压。高耗能产业面临产量腰斩甚至停产风险。传统能源资本投入多年不足，产能扩张缓慢。芯片、光纤等因AI投资热潮价格攀升。全球商品贸易已现放缓迹象。韩国5月出口逆势增长53.2%，凸显半导体产业链的景气度。美国推动关键矿产供应链多元化，G7将就关键矿产供应链等议题协调对华立场。中国在稀土加工和新能源供应链中的主导地位面临新的博弈。</div>
+<div class="meta">热度：★★★☆☆ · 来源：综合国际财经媒体</div>
+</div><div class="card-img">🔗<div class="source-label">Supply Chain</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">10</div>
+<div class="card-body">
+<h3>美联储5月非农大超预期引市场剧震，纳指单日暴跌4.18%</h3>
+<div class="summary">5月非农新增17.2万人（预期8.5万），远超预期。强劲就业数据引发通胀担忧：工资增速居高不下可能使核心通胀更"粘稠"。纳指当日暴跌4.18%，创年内最大单日跌幅。市场对美联储加息的担忧重新取代AI乐观成为交易主线。美国10年期国债收益率应声上涨，创1999年来历史新高。全球金融条件正在收紧，新兴市场面临资本外流和本币贬值双重压力。</div>
+<div class="meta">热度：★★★☆☆ · 来源：综合财经媒体</div>
+</div><div class="card-img">📊<div class="source-label">Markets</div></div></div>
+
+</div>
+
+<!-- 军事 -->
+<div class="section-label">军事</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://www.chinatimes.com/realtimenews/20260612003839-260408?chdtv" target="_blank">美国宣布大幅削减驻欧美军，战略重心加速向亚太转移</a><span class="tag">焦点</span></h3>
+<div class="summary">6月12日，据《纽约时报》援引欧洲高级官员消息，美国已书面通知北约盟国，计划将F-16和F-15E从约150架削减至100架（三分之一），海上侦察机从26架减至15架，撤回全部8架空中加油机，重新部署1艘导弹潜艇、1艘航空母舰及随行数十架战机和多艘驱逐舰。北约欧洲盟军最高司令格林克维奇在柏林航展上证实此举旨在将力量转移至亚太地区。此举发生在特朗普政府持续施压欧洲盟友将军费提高至GDP的3.5%的背景下。北约发言人表示"历史上北约过度依赖美国军事力量"，欧洲需加速自主防务建设。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.chinatimes.com/realtimenews/20260612003839-260408?chdtv" target="_blank">中时新闻网</a>、纽约时报</div>
+</div><div class="card-img">🛩️<div class="source-label">NATO Shift</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3><a href="https://big5.sputniknews.cn/20260608/1071749142.html" target="_blank">英法德宣布联合为乌克兰生产远程武器，俄方表示"绝对不可接受"</a></h3>
+<div class="summary">6月8日，法国总统马克龙、德国总理默茨、英国首相斯塔默与乌克兰总统泽连斯基在伦敦唐宁街举行会谈，会后发表联合声明：三国将共同为乌克兰生产远程打击武器和防空系统，强调增加拦截导弹生产、联合研制防空系统的"迫切必要性"。讨论扩大与乌克兰的长期工业合作以加强欧洲防务。三国坚持冲突解决后在乌克兰部署西方军队的构想。德国Diehl Defence已进入谈判，在德国本土生产乌克兰FP-5火烈鸟巡航导弹（射程3,000+公里，近战斧两倍）。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://big5.sputniknews.cn/20260608/1071749142.html" target="_blank">俄罗斯卫星网</a>、NV Ukraine</div>
+</div><div class="card-img">🚀<div class="source-label">Ukraine Arms</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3><a href="https://m-cn.yna.co.kr/view/ACK20260612003700881" target="_blank">阿联酋紧急空运韩国天弓-II防空系统：拦截成功率96%</a></h3>
+<div class="summary">因霍尔木兹海峡航运受阻，原海运计划改为空运。阿联酋派遣多架C-17运输机飞抵韩国大邱空军基地，接收合同项下第3套天弓-II（M-SAM2）防空系统及导弹，较原计划提前约1个月。此前已部署的2套系统在伊朗导弹袭击期间实战发射60余枚导弹，拦截成功率约96%。该系统曾与美国"爱国者"、以色列"箭"式系统协同作战，成为中东防空网络的关键节点。此事件凸显中东局势紧张下防空需求的急剧增长。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://m-cn.yna.co.kr/view/ACK20260612003700881" target="_blank">韩联社</a></div>
+</div><div class="card-img">🛡️<div class="source-label">Air Defense</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>乌克兰将向盟国额外申请200亿美元，北约已承诺380亿</h3>
+<div class="summary">6月18日拉姆施泰因会议前，乌克兰计划申请200亿美元额外军援。用于爱国者PAC-3导弹（JUMPSTART机制）、无人机和电子战、远程打击武器、直接从乌国防企业采购。北约秘书长鲁特已为2026年设定600亿美元目标。泽连斯基同时表示准备与普京直接谈判，6国确认参与PURL计划。乌克兰国防工业年支出450至500亿美元。但美国新爱国者系统最早可能2030年才能交付，乌方正与多国谈判交换排队位置。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.pravda.com.ua/eng/news/2026/06/12/8038937/" target="_blank">Ukrainska Pravda</a></div>
+</div><div class="card-img">💰<div class="source-label">Ukraine Aid</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>美国批准向盟国出售数百亿美元武器，全球军火市场空前繁荣</h3>
+<div class="summary">美国国务院近期密集批准多项对外军售：丹麦8.42亿美元200枚JASSM-ER巡航导弹（配F-35）、新西兰15亿美元MH-60R直升机、科威特19.8亿美元Anduril反无人机系统、韩国1.06亿美元JDAM制导炸弹套件、英国1.6亿美元LAIRCM飞机导弹防御升级、意大利3,060万美元两栖车辆。总额逾300亿美元。全球国防开支正以冷战以来最快速度增长。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.israeldefense.co.il/en/node/69271" target="_blank">Israel Defense</a></div>
+</div><div class="card-img">💣<div class="source-label">Arms Sales</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3>以色列首次允许北约国家向乌克兰供应含以方组件的武器</h3>
+<div class="summary">在美国持续施压下，以色列授权北约成员国向乌克兰提供含以方火控和光电系统的武器。以制SPIKE导弹全球已售超3万枚，已在多国实现本地化生产。此决定标志着以色列在中东危机背景下对俄乌冲突立场的微妙转变。此前以色列一直避免直接卷入乌克兰冲突，但美伊冲突升级后，以色列对美安全依赖加深，外交政策空间收窄。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://militarnyi.com/en/news/israel-allowed-the-supply-of-weapons-of-its-own-production-to-ukraine/" target="_blank">Militarnyi</a></div>
+</div><div class="card-img">🎯<div class="source-label">Israel Policy</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">7</div>
+<div class="card-body">
+<h3><a href="https://de.haiwainet.cn/n/2026/0612/c456991-32959979.html" target="_blank">柏林国际航空展军工色彩浓厚，欧洲防务自主化加速</a></h3>
+<div class="summary">第55届柏林国际航空展（6月10-14日）参展规模创历史之最，约750家参展商、超100架飞机和直升机参展。军用装备展区大幅扩容，"台风"战斗机、IRIS-T防空系统集中亮相。无人机系统密集展示成为核心看点之一。折射出德国建设"欧洲最强常规军队"以及欧盟推动防务工业自主的战略转型。在美国削减驻欧军力的背景下，欧洲防务一体化进程显著提速。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://de.haiwainet.cn/n/2026/0612/c456991-32959979.html" target="_blank">海外网</a></div>
+</div><div class="card-img">✈️<div class="source-label">Berlin Air Show</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">8</div>
+<div class="card-body">
+<h3><a href="https://sputniknews.cn/20260611/1071803873.html" target="_blank">北约讨论在东翼部署更多侦察无人机，罗马尼亚关闭俄领事馆</a></h3>
+<div class="summary">5月底一架无人机坠落在罗马尼亚东部造成人员受伤后，北约32国大使举行闭门会议，讨论紧急采购更多无人机执行东翼边境空中巡逻任务。6月10日讨论了加快采购的具体计划。罗马尼亚随后宣布关闭俄罗斯驻康斯坦察总领事馆，双边关系进一步紧张。俄方否认涉事无人机为其所属。北约东翼的安全态势持续紧绷。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://sputniknews.cn/20260611/1071803873.html" target="_blank">俄罗斯卫星网</a></div>
+</div><div class="card-img">🛸<div class="source-label">NATO East Wing</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">9</div>
+<div class="card-body">
+<h3>保加利亚停止向乌克兰转运武器，北约内部出现不同声音</h3>
+<div class="summary">保加利亚总理拉德夫6月10日宣布停止从军事储备中向乌克兰转运武器，呼吁外交解决冲突。但保国防工厂继续向欧盟国家供应苏联口径弹药，后者再转运乌克兰。这一决定折射出北约和欧盟内部对乌克兰冲突的不同立场：中东欧前线国家支持继续军援，部分巴尔干国家则日益担忧冲突长期化带来的安全与经济代价。</div>
+<div class="meta">热度：★★☆☆☆ · 来源：<a href="https://www.vietnam.vn/en/bulgaria-ngung-chuyen-vu-khi-cho-ukraine-keu-goi-cham-dut-xung-dot" target="_blank">Vietnam.vn</a></div>
+</div><div class="card-img">🇧🇬<div class="source-label">Bulgaria</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">10</div>
+<div class="card-body">
+<h3>乌克兰-芬兰签署防务互认质量备忘录，加速装备交付前线</h3>
+<div class="summary">两国签署符合北约标准STANAG 4107/AQAP-2070的国防产品质量互认备忘录，自动认可对方质量检验，大幅加速装备交付。乌克兰已与瑞典、土耳其、捷克、法国、德国、挪威和波兰签署类似协议。这一多边互认体系正在构建一个"欧洲防务快速通道"，使乌克兰能够更高效地从多国获取军事装备。</div>
+<div class="meta">热度：★★☆☆☆ · 来源：<a href="https://www.ukrinform.net/rubric-polytics/4132512-ukraine-finland-agree-to-mutual-quality-guarantees-for-defense-products.html" target="_blank">Ukrinform</a></div>
+</div><div class="card-img">🤝<div class="source-label">Defense Pact</div></div></div>
+
+</div>
+
+<!-- 人文 -->
+<div class="section-label">人文</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="http://www.news.cn/photo/20260611/6c7e8af42d114df28bcb54f56b5a8a43/c.html" target="_blank">第二个"文明对话国际日"在全球三地同步举行，400余人参会</a><span class="tag">焦点</span></h3>
+<div class="summary">纽约联合国总部（近300人）、巴黎UNESCO总部（400余人）、维也纳联合国城（300余人）三地同步举行2026年"文明对话国际日"主题活动。联合国秘书长古特雷斯呼吁通过文明对话增进团结，推动构建更加公正、和平的世界。第80届联大主席贝尔伯克强调文明对话是捍卫《联合国宪章》的应有之义。哥伦比亚总统佩特罗呼吁通过文明对话汲取应对全球挑战的智慧。中国外长王毅视频致辞提出四项主张：相互尊重、以人为本、传承创新、交流互鉴。2024年第78届联大正式将6月10日设立为"文明对话国际日"。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="http://www.news.cn/photo/20260611/6c7e8af42d114df28bcb54f56b5a8a43/c.html" target="_blank">新华网</a></div>
+</div><div class="card-img">🌍<div class="source-label">UNESCO</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3><a href="http://news.china.com.cn/2026-06/12/content_118545390.shtml" target="_blank">"2026·全球人权治理高端论坛"在京开幕，首次将"数字人权"纳入国家保护框架</a><span class="tag">焦点</span></h3>
+<div class="summary">6月11-12日，由中国国务院新闻办公室与外交部共同主办，400余名全球代表出席。主题："携手发展 共享人权——《发展权利宣言》通过40周年与全球人权治理新愿景"。五大分论坛涵盖AI时代发展权保障、绿色发展与人权保障、现代化与人的自由全面发展等。发布《国家人权行动计划（2026-2030年）》，首次将"数字人权"纳入保护框架。伊拉克前总统、冈比亚副总统、几内亚比绍司法部长等多国政要出席。张维为总结中国路径三大特征：整体主义、民本主义、行动主义。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="http://news.china.com.cn/2026-06/12/content_118545390.shtml" target="_blank">中国网</a></div>
+</div><div class="card-img">⚖️<div class="source-label">Human Rights</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3><a href="http://news.cyol.com/gb/articles/2026-06/12/content_enyVxNh4eM.html" target="_blank">第二届世界古典学大会在雅典举行：古典智慧回应现代挑战</a></h3>
+<div class="summary">6月9-10日，来自亚、欧、非、北美等地200余名学者齐聚希腊雅典。主题"古今对话：古典智慧的现代启示"，聚焦地缘冲突、气候变化、技术伦理与社会治理等当代挑战。大会发布《以古典智慧照亮人类前行之路》共同倡议。中国古典文明研究院同步发布"全球学者驻研访学计划"。联合国教科文组织总干事阿纳尼视频致辞，强调古典思想中的责任、对话与尊重人类尊严等理念在当今世界的重要价值。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="http://news.cyol.com/gb/articles/2026-06/12/content_enyVxNh4eM.html" target="_blank">中青在线</a></div>
+</div><div class="card-img">🏛️<div class="source-label">Classics</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3><a href="https://www.chinatimes.com/realtimenews/20260612002522-260409?chdtv" target="_blank">AI时代发展权不能凌驾人权：多国专家聚焦"数字人权"</a></h3>
+<div class="summary">全球人权治理论坛期间，多国专家就AI与人权关系展开激烈讨论。波兰学者倪丹康担忧AI可能造成"思想上的懒惰"，呼吁教育领域将AI视为工具而非向导。韩国学者边贤珍探讨生成式AI如何重塑人类创造力。论坛共识：每个人既是"生物人"也是"数字人"，数字人权应得到与线下同等的保护。中国在《国家人权行动计划(2026-2030年)》中首次将"数字人权"纳入保护框架。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.chinatimes.com/realtimenews/20260612002522-260409?chdtv" target="_blank">中时新闻网</a></div>
+</div><div class="card-img">🤖<div class="source-label">AI & Rights</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3><a href="http://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/j3u3t6/stories/WS6a251307a310942cc49b05a6.html" target="_blank">中国人文学科发展大会在苏州举行：数智时代的人文学科转型</a></h3>
+<div class="summary">中国人民大学与苏州大学联合举办，主题"数智时代的人文学科：文化传承发展与自主知识体系建构"。发布两项重大成果："大型城市虚拟重建"项目（数字技术与文化遗产保护）和"海外中国数据回流"项目（国际学术资源整理利用）。六场圆桌对话深入探讨数字伦理、人机关系、智能社会运行等问题。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="http://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/j3u3t6/stories/WS6a251307a310942cc49b05a6.html" target="_blank">中国日报</a></div>
+</div><div class="card-img">📚<div class="source-label">Humanities</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3>联合国教科文组织东亚办事处：携手中方以科技守护文明</h3>
+<div class="summary">联合国教科文组织东亚地区办事处主任夏泽翰接受央视专访，高度评价中方主办的世界汉学家大会和世界古典学大会，强调全球文明倡议在应对地缘冲突、气候变化等挑战中的价值。位于上海的UNESCO国际STEM教育研究所将推动与中国在教育、科技等领域深度合作，助力全球发展中国家弥合数字鸿沟、加强人工智能能力建设。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://news.cnr.cn/native/gd/20260610/t20260610_527656148.shtml" target="_blank">央广网</a></div>
+</div><div class="card-img">🏫<div class="source-label">UNESCO</div></div></div>
+
+</div>
+
+<!-- 体育 -->
+<div class="section-label">体育</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://www.chinapress.com.my/20260609/" target="_blank">FIFA美加墨世界杯今日揭幕！48队104场历史之最，三场开幕式史无前例</a><span class="tag">焦点</span></h3>
+<div class="summary">6月11日至7月19日，第23届男足世界杯在美国、加拿大、墨西哥三国联合举办。首次扩军至48支球队、104场比赛，首次由三国联合承办。墨西哥城（6/12）、多伦多（6/13）、洛杉矶（6/13）三场开幕式连轴上演。揭幕战墨西哥vs南非6月12日03:00打响。夏奇拉、Katy Perry、BLACKPINK Lisa献唱开幕式。决赛7月20日在纽约大都会人寿体育场举行，首次引入"NFL超级碗式"决赛中场秀。决赛票价已炒至1万美元以上。FIFA预计全球观众超50亿人次，总收入突破110亿美元。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.chinapress.com.my/20260609/" target="_blank">中国报</a>、综合体育媒体</div>
+</div><div class="card-img">⚽<div class="source-label">FIFA World Cup</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3>哈兰德vs姆巴佩6月27日世纪对决！世界杯小组赛八大必看场次</h3>
+<div class="summary">挪威（哈兰德）vs法国（姆巴佩）被公认为小组赛最受瞩目对决。其他必看场次包括：巴西vs摩洛哥（6/14）、荷兰vs日本（6/15）、英格兰vs克罗地亚（6/18）。巴西vs摩洛哥一役中，巴西能否在扩军后的世界杯延续"桑巴军团"强势表现备受关注。英格兰vs克罗地亚是2018年世界杯半决赛的恩怨重演。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="http://www.ppsport.com/article/news/2552745.html" target="_blank">PP体育</a></div>
+</div><div class="card-img">🌟<div class="source-label">Star Match</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3>NBA总决赛与世界杯"世纪撞期"：马刺vs尼克斯G4-G7日程全面冲突</h3>
+<div class="summary">NBA总决赛G4（6月11日）、G5（6月14日，同日巴西vs摩洛哥）、G6（6月17日，同日挪威亮相）、G7如有（6月20日vs巴西vs海地）。尼克斯2-1领先马刺。全球体育迷陷入"幸福的烦恼"——电视不够用，社交媒体上#TVnotEnough话题登上热搜。两大赛事赛程重叠引发罕见"流量争夺战"，广告商和转播商面临两难。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.chinapress.com.my/20260609/" target="_blank">中国报</a></div>
+</div><div class="card-img">🏀<div class="source-label">NBA Finals</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>皇马1.5亿欧报价阿尔瓦雷斯遭马竞拒绝，世界杯转会市场升温</h3>
+<div class="summary">马德里竞技明确表态阿根廷前锋为非卖品。阿尔瓦雷斯是阿根廷世界杯卫冕阵容核心成员。皇马此举意在补强本泽马离开后的锋线空缺。世界杯期间转会市场异常活跃，多名在世界杯上表现亮眼的球员身价看涨。卡塞米罗即将加盟迈阿密国际，与梅西会师MLS，成为"美职联全明星阵容"最新成员。</div>
+<div class="meta">热度：★★★★☆ · 来源：综合体育媒体</div>
+</div><div class="card-img">💶<div class="source-label">Transfer</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>2026全年体育大赛前瞻：女篮世界杯+名古屋亚运会+达喀尔青奥会</h3>
+<div class="summary">2026年堪称"体育大年"：女篮世界杯9月4-13日德国柏林举行，中国女篮目标冲击奖牌。名古屋亚运会9月19日-10月4日，是2028年洛杉矶奥运会前亚洲最重要的综合性运动会。达喀尔青奥会10月31日-11月13日，首次在非洲大陆举办奥林匹克赛事。此前2月米兰-科尔蒂纳冬奥会已落幕，中国代表团创境外参赛最佳战绩。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://epaper.xkb.com.cn/view/1258835" target="_blank">新快报</a></div>
+</div><div class="card-img">📅<div class="source-label">2026 Sports</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3>中国元素深度参与世界杯：16个全球赞助商中4家中国企业</h3>
+<div class="summary">马宁（连续两届入围）、傅明（VAR）、周飞（助理裁判）入选裁判名单，中国裁判连续两届执法世界杯。海信、蒙牛、万达、联想四家中国企业占16个全球赞助商的四分之一。义乌生产的足球、球衣、旗帜、纪念品等周边产品大量涌入世界杯市场。10位前中超外援（金玟哉、维特塞尔等）代表各自国家参赛。浙江队外援朴镇燮入选韩国队名单。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://m.dzplus.dzng.com/share/general/0/NEWS3450879IXILRIMSZURSB" target="_blank">大众新闻</a></div>
+</div><div class="card-img">🇨🇳<div class="source-label">China Elements</div></div></div>
+
+</div>
+
+<!-- === CHINA === -->
+<div class="sub-part-label" id="china"><span class="icon">🇨🇳</span> 中国 <span class="count">· CHINA</span></div>
+
+<div class="section-label">政治</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://china.cnr.cn/news/sz/20260612/t20260612_527657630.shtml" target="_blank">李强连续主持国务院常务会议，密集部署"十五五"规划配套方案</a><span class="tag">焦点</span></h3>
+<div class="summary">6月上旬，国务院总理李强连续主持两次常务会议。6月5日会议审议通过《实施就业优先战略"十五五"规划》《退役军人就业创业促进条例（草案）》，部署推进新型工业化和未来产业发展，强调以新一代智能制造为主攻方向，系统布局原创性颠覆性技术攻关。6月11日会议审议通过《教育发展"十五五"规划》《美丽中国建设"十五五"规划》，原则通过《道路交通安全法（修订草案）》，研究2025年度中央预算执行审计整改工作。两次会议覆盖就业、教育、生态、科技、法治等多个关键领域，为"十五五"开局密集布局。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://china.cnr.cn/news/sz/20260612/t20260612_527657630.shtml" target="_blank">央广网</a>、<a href="http://cpc.people.com.cn/BIG5/n1/2026/0606/c64094-40734970.html" target="_blank">人民网</a></div>
+</div><div class="card-img">🏛️<div class="source-label">State Council</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3>全党"正确政绩观学习教育"全面铺开，李希赴河南调研</h3>
+<div class="summary">中央派出4个指导组完成对10个地方和单位的进驻，全党"树立和践行正确政绩观学习教育"全面铺开。6月8日至10日，中央纪委书记李希赴河南调研，强调扎实开展正确政绩观学习教育，服务保障"十五五"开好局。调研期间深入基层了解学习教育开展情况，强调要以学促改、以学促干。</div>
+<div class="meta">热度：★★★★★ · 来源：综合新华社、中央纪委国家监委网站</div>
+</div><div class="card-img">🔴<div class="source-label">Party Building</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3>上海市副市长陈宇剑被查，反腐败力度持续保持高压态势</h3>
+<div class="summary">上海市副市长陈宇剑接受中央纪委国家监委纪律审查和监察调查。同期山西省应急管理厅副厅长张和平、黑龙江省农业农村厅原厅长王金会等多名厅级干部被查。6月反腐行动延续了"打虎拍蝇"的高压态势。此前国家体育总局原副局长杜兆才一审获刑17年，反腐败向体育、农业、应急管理等多个领域纵深推进。</div>
+<div class="meta">热度：★★★★☆ · 来源：中央纪委国家监委网站、综合媒体报道</div>
+</div><div class="card-img">⚖️<div class="source-label">Anti-Corruption</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>习近平致电祝贺路易丝·阿伯就任加拿大第31任总督</h3>
+<div class="summary">6月8日，习近平主席致电祝贺路易丝·阿伯就任加拿大第31任总督。习近平表示愿同阿伯总督一道努力，推动中加关系健康稳定发展。此前加拿大总理卡尼出席G7峰会将与中国进行多边层面互动。在中加关系经历多年波折后，近期高层互动释放出缓和信号。</div>
+<div class="meta">热度：★★★☆☆ · 来源：新华社</div>
+</div><div class="card-img">📩<div class="source-label">Diplomacy</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>王毅向"文明对话国际日"全球主题活动发表视频致辞，提出四项主张</h3>
+<div class="summary">6月8日，外交部长王毅以视频方式向2026年"文明对话国际日"全球主题活动发表致辞，提出四项主张：相互尊重、以人为本、传承创新、交流互鉴。王毅强调中方愿与各国一道推动全球文明倡议落地生根。同日王毅还在安理会表态：实现乌克兰问题政治解决"仍任重道远"。</div>
+<div class="meta">热度：★★★☆☆ · 来源：新华社、<a href="http://politics.people.com.cn/BIG5/n1/2026/0609/c1001-40736337.html" target="_blank">人民网</a></div>
+</div><div class="card-img">🎙️<div class="source-label">Wang Yi</div></div></div>
+
+</div>
+
+<!-- 中国经济 -->
+<div class="section-label">经济</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3>5月出口同比增19.4%、进口增27.4%：外需再超内需驱动增长</h3>
+<div class="summary">5月贸易数据大幅超预期：出口同比增长19.4%，进口增长27.4%，贸易顺差达1054.3亿美元。AI产业链贡献出口增速约10个百分点（芯片、光模块、服务器等），非AI品类约5个百分点。韩国5月出口同比增长53.2%，印证全球半导体投资热潮。汽车出口5月达93万辆，同比增68.7%；新能源汽车出口44.6万辆，同比增长1.1倍。人民币呈中长期升值趋势，6月底中间价预期均值约6.8。</div>
+<div class="meta">热度：★★★★★ · 来源：海关总署、<a href="https://fund.eastmoney.com/a/202606103766511543.html" target="_blank">东方财富</a></div>
+</div><div class="card-img">📈<div class="source-label">Trade Data</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3>A股结构性行情持续，AI半导体盈利增速54%-123%，中外机构建议"哑铃型"配置</h3>
+<div class="summary">电子、计算机、半导体板块一季度盈利增速达54%至123%。半导体板块受AI资本开支持续超预期推动大涨，纳指PE 35.9倍处于十年82%分位但非泡沫。中外资机构普遍建议"哑铃型"策略：一端配置AI硬件（芯片/光模块/存储/液冷/国产算力），另一端配置高股息央国企和上游资源品（能源/材料）。公募、社保、保险等长线资金持续流入，中国资产全球配置吸引力稳步抬升。东吴证券中期策略会研判中国资产正从"国内配置池"走向"全球配置池"。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.chnfund.com/article/AR20260607031650130" target="_blank">中国基金报</a>、东吴证券</div>
+</div><div class="card-img">💹<div class="source-label">A-Share</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3>一线楼市分化企稳：上海二手房连涨3月，深圳宅地溢价150%刷新纪录</h3>
+<div class="summary">上海二手房价格连续3个月上涨，核心"老破小"率先回暖，租金回报率回升至2.5%-3%。深圳南山宅地拍卖溢价150.74%，楼面价10.87万元/㎡刷新全国纪录。超70城同步推进国资收储存量房，央行再贷款资金支持比例提至100%。公积金拟扩至装修和物业费，覆盖灵活就业人员。但全国分化加剧：一线和强二线城市回暖，三四线城市库存压力不减。5月房地产开发投资增速预期均值-14.3%，投资端企稳仍需时间。</div>
+<div class="meta">热度：★★★★☆ · 来源：综合财经媒体、国家统计局</div>
+</div><div class="card-img">🏠<div class="source-label">Real Estate</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>中国一季度GDP增速5.0%领跑全球，全年4.5%以上目标难度不大</h3>
+<div class="summary">一季度GDP增速5.0%，位居全球主要经济体前列。兴业研究、中金公司等机构判断：通缩已实质性结束，全年实现4.5%以上增速目标难度不大。但结构隐忧仍存：AI产业链高景气与传统行业调整并存，消费内需修复偏弱（补贴退坡后耐用品承压），PPI与CPI走势分化加剧企业利润压力。经济特征呈现"供给强于需求、外需强于内需、新经济占比超旧经济"的K型复苏格局。"新经济"（AI、新能源、高端制造）GDP占比已超越地产建筑等"旧经济"。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.163.com/dy/article/KV4N6P9L05568W0A.html?referFrom=" target="_blank">兴业研究</a></div>
+</div><div class="card-img">🇨🇳<div class="source-label">GDP</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>个人所得税前5个月同比增12%，消费复苏基础继续巩固</h3>
+<div class="summary">财政部数据显示，前5个月个人所得税收入7,643.9亿元，同比增长12%，反映就业和居民收入持续改善。5月CPI同比1.3%（4月为1.2%），总体平稳。PPI同比3.6%（4月为2.8%），涨幅扩大，下半年或超4%。5月新增贷款约5,012亿元，社融总量约2.4万亿元，M2同比增速8.6%。外汇储备5月末34,422亿美元，环比增317亿美元。6月LPR和存准大概率维持不变。海洋经济发展指数128.8，比上年增长2.2%。全国小麦收获进度近七成。</div>
+<div class="meta">热度：★★★☆☆ · 来源：财政部、中国人民银行、国家统计局</div>
+</div><div class="card-img">💰<div class="source-label">Fiscal</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3>"从人口红利到Token红利"：2026宏观经济中期展望发布</h3>
+<div class="summary">兴业研究发布年中展望，提出中国正从"人口红利"转向"Token红利"——AI算力成本优势成为新竞争优势。中国AI产业周期远未终结，大模型训练和推理需求持续爆发。"反内卷"政策推动工业企业利润率修复。全年"十五五"重大项目将在下半年集中落地，支撑全年经济增长。但需关注地缘冲突推高能源价格通过上游涨价向下游传导的结构性物价分化风险。首席经济学家信心指数6月为49.9，较上月有所回落，显示政策需持续协同发力以巩固市场信心。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://www.163.com/dy/article/KV4N6P9L05568W0A.html?referFrom=" target="_blank">兴业研究</a></div>
+</div><div class="card-img">🤖<div class="source-label">Token Economy</div></div></div>
+
+</div>
+
+<!-- 中国军事 -->
+<div class="section-label">军事</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://www.163.com/dy/article/KUQVPS740535JSIM.html?referFrom=" target="_blank">荷兰军舰闯南海又穿台海，中方电子战驱离升级为"重大反制"</a><span class="tag">焦点</span></h3>
+<div class="summary">荷兰海军"德鲁伊特"号护卫舰5月27日非法闯入中国西沙群岛海域，多次升空NH90舰载直升机侵入中国领空。解放军南部战区迅速组织海空兵力，采取语音警告+警示性电子干扰等措施予以外逼驱离，使对方通讯、数据链、雷达系统陷入瘫痪。此后该舰继续北上过航台湾海峡，东部战区组织海空兵力全程跟监警戒，包括出动武装直升机低空飞越荷舰上空。军事专家杜文龙指出这是"驱离行动的重大升级"——从喊话警告升级为主动电子压制，南部战区通报连用三个"严重"定性。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://static.cdsb.com/micropub/Articles/202606/5620152435d8f81063ee80c45cf2c1e3.html" target="_blank">红星新闻</a>、<a href="https://www.zaobao.com/news/china/story20260605-9163258" target="_blank">联合早报</a></div>
+</div><div class="card-img">🚢<div class="source-label">South China Sea</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3>日菲单方面划定台湾以东海域，中方连出两记"实拳"：海警执法+升旗宣誓主权</h3>
+<div class="summary">5月28日日本首相高市早苗与菲律宾总统马科斯在东京会谈，单方面宣布启动中国台湾岛以东海域专属经济区与大陆架划界谈判。中方连续出拳反制：6月1日海警岱山舰编队位台湾岛以东海域依法执法巡查；6月6日交通运输部组织福建/广东海事局开展台湾岛东部海域海上交通专项执法行动；6月8日执法编队在台湾岛东南海域（东经124°20′、北纬21°29′）举行升旗仪式宣誓主权。国防部发言人张晓刚6月9日严厉警告：日菲若一意孤行"只会求锤得锤"。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://static.cdsb.com/micropub/Articles/202606/9e9c3cc7875e34c04ba935f4b784186c.html" target="_blank">红星新闻</a>、<a href="http://www.81.cn/ss_208539/16466443.html" target="_blank">国防部网站</a></div>
+</div><div class="card-img">⚓<div class="source-label">Taiwan Waters</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3><a href="https://www.zaobao.com/news/china/story20260609-9178485" target="_blank">国防部密集发声："日菲若一意孤行只会求锤得锤"，警告"台独"勿倚外谋独</a></h3>
+<div class="summary">国防部发言人张晓刚大校在6月9日发布会上密集回应热点问题。回应日菲划界谈判：敦促立即停止非法侵权挑衅，"日菲若一意孤行只会求锤得锤"。回应涉台问题：台独与台海和平水火不容，"任何'倚外谋独'、'以武谋独'的图谋注定失败"。回应辽宁舰航母编队西太平洋训练：年度计划内正常安排，对日方跟监已依法依规处置。军事专家分析美日菲正打造"岛链火力封锁网"——在菲律宾部署"堤丰"系统、日本西南诸岛部署导弹、菲律宾装备"布拉莫斯"导弹。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://news.qq.com/rain/a/20260609A074OE00" target="_blank">国防部发布</a>、<a href="https://www.zaobao.com/news/china/story20260609-9178485" target="_blank">联合早报</a></div>
+</div><div class="card-img">🛡️<div class="source-label">Defense Ministry</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>辽宁舰航母编队西太平洋训练，日本防卫省多次跟监</h3>
+<div class="summary">辽宁舰航母编队近期在西太平洋进行年度计划内训练，日本防卫省多次跟监并公布舰艇数量、海域和舰载机起降架次。国防部回应：中方舰艇编队依法依规处置日方跟监，训练活动是正常安排。此次训练正值美日菲在台海以东海域频繁活动的敏感时期，被视为中国在西太平洋维护海洋权益的重要军事存在展示。</div>
+<div class="meta">热度：★★★★☆ · 来源：国防部网站、日本防卫省</div>
+</div><div class="card-img">🚢<div class="source-label">Liaoning</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>"海巡06"轮等在台湾岛东部海域举行升旗仪式宣誓主权</h3>
+<div class="summary">6月8日，交通运输部组织的台湾岛东部海域海上交通专项执法编队，在台湾岛东南海域（东经124°20′、北纬21°29′）举行升旗仪式。参与船艇包括"海巡06"轮等。此举是在日菲单方面启动台湾以东海域划界谈判后的主权宣示行动，具有明确的执法和主权双重含义。解放军报对此进行了详细报道。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="http://www.81.cn/ss_208539/16466443.html" target="_blank">解放军报</a></div>
+</div><div class="card-img">🚩<div class="source-label">Enforcement</div></div></div>
+
+</div>
+
+<!-- 中国人文 -->
+<div class="section-label">人文</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://www.news.cn/ci/20260612/c01a15c466c249cc8cef23681e1af764/c.html" target="_blank">2026年文化和自然遗产日：全国7000余项活动，主场武汉十二大配套活动</a><span class="tag">焦点</span></h3>
+<div class="summary">6月13日是2026年"文化和自然遗产日"。国家文物局在武汉举办主场城市活动，包括十二大配套活动和六个专题展览。全国各地将开展7000余项非遗宣传展示活动。"多彩非遗嵌入生活日常"成为年度主题。新华网推出《资金赋能非遗传承，千年技艺如何焕发时代活力》深度报道。山西省文物局同步启动系列文物保护宣传。中国文化遗产保护正从"抢救性保护"走向"系统性活化"新阶段。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="http://ent-app.people.cn/n1/2026/0604/c1012-40734061.html" target="_blank">人民网</a>、<a href="https://www.news.cn/ci/20260612/c01a15c466c249cc8cef23681e1af764/c.html" target="_blank">新华网</a></div>
+</div><div class="card-img">🏺<div class="source-label">Heritage</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3>安徽高考顺利结束，预计6月25日公布成绩</h3>
+<div class="summary">安徽省2026年高考于6月9日顺利结束，全省预计6月25日公布成绩和分数线。今年全国高考报名人数再创历史新高。教育部此前强调稳妥推进高考综合改革，完善分类考试、综合评价、多元录取的招生模式。"教育发展'十五五'规划"已获国务院常务会议审议通过，强调促进公平、优化结构、提高质量，健全适应学龄人口变化的教育资源配置机制。</div>
+<div class="meta">热度：★★★★☆ · 来源：安徽省教育招生考试院</div>
+</div><div class="card-img">📝<div class="source-label">Gaokao</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3>非遗赋能生活：资金+科技双轮驱动千年技艺焕发时代活力</h3>
+<div class="summary">新华网深度报道指出，中国非遗保护进入"资金赋能"新阶段——中央和地方政府加大投入，社会资本通过文创产业基金积极参与。数字化技术（3D扫描、AI修复、VR展示）为非遗活化提供新工具。95后、00后非遗传承人崛起，通过直播电商和短视频平台将传统技艺推向年轻消费者。"文化和自然遗产日"成为全民文化盛宴，推动非遗从"博物馆"走向"日常生活"。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.news.cn/ci/20260612/c01a15c466c249cc8cef23681e1af764/c.html" target="_blank">新华网</a></div>
+</div><div class="card-img">🎭<div class="source-label">ICH</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>"让文物属于人民 服务人民"：文物保护社会化新探索</h3>
+<div class="summary">河南省社科联推出专题报道，探讨文物保护从"国家包办"到"社会共建"的转型路径。民间收藏、非国有博物馆、社区参与式保护等新模式在各地涌现。数字化手段（如"大型城市虚拟重建"项目）让公众可以"走进"历史空间。文保志愿者队伍在全国壮大至数十万人。但民间文保的资金可持续性、专业化水平参差不齐等问题仍需政策引导。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://www.hnzk.gov.cn/zhikuxinwen/22716.html" target="_blank">河南智库</a></div>
+</div><div class="card-img">🏛️<div class="source-label">Heritage Protection</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>武汉：文化和自然遗产日主场城市，六专题展览涵盖历史、科技、非遗</h3>
+<div class="summary">作为2026年文化和自然遗产日主场城市，武汉策划了十二大配套活动和六个专题展览，涵盖长江文明、荆楚非遗、数字文保、青少年教育等主题。武汉是国家历史文化名城，此次主场活动将进一步彰显其中部文化中心的地位。活动期间还将发布"全国文化遗产活化利用十佳案例"。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="http://ent-app.people.cn/n1/2026/0604/c1012-40734061.html" target="_blank">人民网</a></div>
+</div><div class="card-img">🏙️<div class="source-label">Wuhan</div></div></div>
+
+</div>
+
+<!-- 中国体育 -->
+<div class="section-label">体育</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3>贵州"村超"三年扩容至137队，累计接待游客2750万人次，旅游收入312亿元</h3>
+<div class="summary">从2023年一炮而红至今，贵州榕江"村超"联赛持续扩容，参赛队伍从最初的20支增至137支。累计接待游客2,750万人次，旅游综合收入突破312亿元。"村超"模式被全国复制：江苏"苏超"第二届升级开赛，首轮4场场均超3.1万人观赛，上赛季线上直播观看超22亿人次；湖南"湘超"永州队以草根阵容（队员含高中生、外卖骑手）逆袭夺冠，全城万人空巷庆祝；东北超等业余联赛蓬勃发展。中国足球正从"为国争光"转向"平民参与"新阶段。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.nfnews.com/content/v6JNjnlE6G.html" target="_blank">南方日报</a></div>
+</div><div class="card-img">⚽<div class="source-label">Cun Chao</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3>中超升班马重庆铜梁龙半程24分高居第二，年轻球员为核心班底</h3>
+<div class="summary">2026赛季中超联赛半程战罢，升班马重庆铜梁龙表现惊艳：15轮6胜6平3负积24分，高居积分榜第二位，仅落后领头羊。球队以年轻球员为核心班底，展现出不俗的战术素养和战斗精神。重庆铜梁龙还与赞助商长安启源联动葡萄牙国家队，探索本土足球IP国际化。中超3月6日开赛，将在11月8日落幕，世界杯期间联赛正常进行。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.hbhxdj.cn/news/zuqiu/zhongchao/126161.html" target="_blank">综合体育媒体</a></div>
+</div><div class="card-img">🏟️<div class="source-label">CSL</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3>中国元素闪耀世界杯：马宁连续两届入选裁判名单，4家中国企业赞助</h3>
+<div class="summary">尽管国足缺席世界杯，中国元素仍深度参与。裁判方面：马宁（主裁判，连续两届入围）、傅明（VAR）、周飞（助理裁判）入选裁判名单，中国裁判在国际足坛话语权持续提升。商业方面：海信、蒙牛、万达、联想四家中国企业占16个全球赞助商的四分之一。义乌产足球、球衣、旗帜等周边产品大量涌入世界杯市场。10位前中超外援代表各自国家参赛。浙江队外援朴镇燮入选韩国队名单。卡尔美为东北超等草根联赛提供72小时定制球衣服务。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://m.dzplus.dzng.com/share/general/0/NEWS3450879IXILRIMSZURSB" target="_blank">大众新闻</a>、综合体育媒体</div>
+</div><div class="card-img">🏆<div class="source-label">World Cup</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>中国足协公布2026赛季竞赛日历：中超3月6日开赛，足协杯12月6日收官</h3>
+<div class="summary">2026赛季中超3月6日开赛，11月8日落幕，共30轮比赛。中甲3月14日至11月7日，中乙3月21日至11月8日。足协杯决赛12月6日收官。超级杯首场比赛2月28日举行。国际足联2026年起将窗口期由5个减少为4个（3/6/9-10/11月），国家队依据新窗口期备战，不提前组织集训。U-23国家队将参加亚足联U23亚洲杯和名古屋亚运会（9月20日-10月4日）。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="http://www.titan24.com/publish/app/data/2025/11/20/573858/os_news.html" target="_blank">体坛周报</a></div>
+</div><div class="card-img">📅<div class="source-label">Calendar</div></div></div>
+
+</div>
+
+<!-- ===== PART 2 ===== -->
+<div class="part-header">第二部分 · 科学技术关注领域</div>
+
+<div class="section-label" id="science">全球科学研究重要事件</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://www.cas.cn/cm/202606/t20260612_5112339.shtml" target="_blank">JUNO中微子实验登上Nature封面：开启精密中微子振荡时代</a><span class="tag">Nature封面</span></h3>
+<div class="summary">中国江门地下700米中微子观测站（JUNO）首批物理成果登上6月10日Nature封面。仅59天数据分析即实现θ₁₂和Δm²₂₁两个中微子振荡参数的精密测量，精度超越此前所有实验总和1.6倍。JUNO采用2万吨液体闪烁体探测器，是国际中微子物理旗舰实验。Nature称其"开启精密中微子振荡测量时代"。该成果被视为中国基础物理从"跟随"到"领跑"的标志性里程碑。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.cas.cn/cm/202606/t20260612_5112339.shtml" target="_blank">中科院</a>、Nature</div>
+</div><div class="card-img">🔭<div class="source-label">Nature Cover</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3><a href="https://www.eurekalert.org/news-releases/1131143" target="_blank">真核细胞起源被改写：超级计算机重构LECA，巨型病毒充当基因载体</a><span class="tag">Nature</span></h3>
+<div class="summary">IRB Barcelona的Gabaldón团队利用MareNostrum超级计算机，通过大规模基因组分析重构了LECA（最后真核共同祖先），获得颠覆性发现：真核细胞复杂性并非源于一次共生事件，而是微生物持续数百万年渐进联盟的结果。线粒体祖先之外，Myxococcota和Planctomycetota两大类细菌留下了显著遗传印记。巨型病毒（Nucleocytoviricota）可能充当了微生物间的基因转移载体。该成果发表于Nature，被评价为"改写了生命演化教科书"。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.eurekalert.org/news-releases/1131143" target="_blank">EurekAlert</a>、Nature</div>
+</div><div class="card-img">🧬<div class="source-label">Nature</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3>2026年Kavli奖揭晓：扭角电子学、突触翻译、银河并合三大领域获奖</h3>
+<div class="summary">纳米科学奖授予"扭角电子学"开创者（Andrei、Jarillo-Herrero、MacDonald）——将石墨烯堆叠旋转1.1°"魔角"，一种材料即可在金属、绝缘体、超导体之间随意切换，被誉为"量子瑞士军刀"。神经科学奖授予突触局部蛋白质翻译发现者（Holt、Martin、Schuman、Steward），颠覆了神经元蛋白质只由胞体生产的百年认知。天体物理奖授予银河系并合吸积理论奠基人（Belokurov、Helmi、Ibata），证明银河系通过层级并合而建。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.kavliprize.org/2026-kavli-prize-laureates-announced" target="_blank">Kavli Prize</a></div>
+</div><div class="card-img">🏅<div class="source-label">Kavli Prize</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3><a href="https://www.techbriefs.com/component/content/article/55282-worlds-first-2d-non-silicon-computer-developed" target="_blank">世界首台2D非硅计算机诞生：2000+原子厚度晶体管，开启后硅时代</a></h3>
+<div class="summary">宾州州立大学Saptarshi Das团队用二硫化钼（n型）和二硒化钨（p型）制造了世界首台完全由二维材料构建的CMOS计算机，集成逾2,000个晶体管，可执行25kHz逻辑运算。所有晶体管原子级薄，开辟了超越硅基的"后摩尔时代"新路径。应用前景包括柔性电子、可穿戴设备和超低功耗传感器。发表于Nature Electronics。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.techbriefs.com/component/content/article/55282-worlds-first-2d-non-silicon-computer-developed" target="_blank">TechBriefs</a></div>
+</div><div class="card-img">💻<div class="source-label">2D Computer</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3><a href="https://viterbischool.usc.edu/news/2026/06/usc-scientists-built-a-tiny-system-that-thinks-like-a-brain-and-runs-on-thin-air/" target="_blank">USC造出零电池、零处理器的类脑系统：从环境汲取能量</a><span class="tag">Nature Sensors封面</span></h3>
+<div class="summary">南加州大学J. Joshua Yang教授团队制造了一枚硬币大小的全模拟自供电神经形态系统——无需电池、无需处理器、无需外部电源。忆阻器模拟神经元和突触，直接从环境信号（光、压力、热量）中获取能量。潜在应用场景包括野火闪电检测、智能眼镜、深空探测器。发表于Nature Sensors封面文章。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://viterbischool.usc.edu/news/2026/06/usc-scientists-built-a-tiny-system-that-thinks-like-a-brain-and-runs-on-thin-air/" target="_blank">USC Viterbi</a></div>
+</div><div class="card-img">🧠<div class="source-label">Neuromorphic</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3><a href="http://english.cebsit.cas.cn/News/ResearchNews/2026Year/202606/t20260612_1161743.html" target="_blank">斑马鱼全脑决策机制被破解：丘脑"记忆开关"+脑干"积分器"</a><span class="tag">Nature</span></h3>
+<div class="summary">中科院与北京大学联合在Nature发表：利用全脑单细胞分辨率钙成像技术，首次在脊椎动物全脑中捕捉到历史偏向决策的完整神经机制。发现丘脑背侧是一个"记忆开关"，将近期经历存储为稳定的离散状态；脑干则充当"积分器"，将历史信息与当前感官输入结合。该发现对理解人类决策、成瘾、创伤后应激障碍等具有重要启示。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="http://english.cebsit.cas.cn/News/ResearchNews/2026Year/202606/t20260612_1161743.html" target="_blank">CAS CEBSIT</a>、Nature</div>
+</div><div class="card-img">🐟<div class="source-label">Zebrafish</div></div></div>
+
+</div>
+
+<!-- 临床医学 -->
+<div class="section-label" id="clinical">临床医学</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3>胰腺癌治疗历史性突破：Daraxonrasib III期生存期翻倍至13.2个月</h3>
+<div class="summary">Daraxonrasib（泛RAS抑制剂）III期临床数据在ASCO 2026引爆全场：晚期胰腺癌中位生存期从6.7个月提升至13.2个月，死亡风险降低60%。靶向90%以上胰腺癌KRAS突变。这是"癌王"治疗史上最重大的突破之一，已获FDA优先审评凭证。同期KRAS抑制剂从单一G12C向泛KRAS全覆盖扩展，胰腺癌二线治疗PFS和OS翻倍。</div>
+<div class="meta">热度：★★★★★ · 来源：ASCO 2026 / NEJM</div>
+</div><div class="card-img">🔬<div class="source-label">Pancreatic Cancer</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3><a href="https://news.sciencenet.cn/htmlnews/2026/6/566433.shtm" target="_blank">全球首创AAV基因疗法一次治疗终身降脂：LDL-C降幅超96%</a><span class="tag">Nature Medicine</span></h3>
+<div class="summary">西安交大袁祖贻/吴岳团队NGGT006——全球首个进入临床的HoFH基因治疗。AAV8载体递送LDLR基因，高剂量组LDL-C从11.17 mmol/L降至<1.8 mmol/L，降幅超96%，52周持续有效。实现了从"终生服药"到"一次治疗"的范式转变。罕见家族性高胆固醇血症（HoFH）患者此前中位生存期仅约30年。发表于Nature Medicine。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://news.sciencenet.cn/htmlnews/2026/6/566433.shtm" target="_blank">科学网</a>、Nature Medicine</div>
+</div><div class="card-img">🧬<div class="source-label">Gene Therapy</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3><a href="https://www.163.com/dy/article/KV7K7IBL052583KJ.html" target="_blank">中国原创RNA编辑技术（LEAPER）治疗DMD：从不能走到走2公里</a><span class="tag">Cell</span></h3>
+<div class="summary">昌平实验室/北京大学魏文胜团队原创的LEAPER RNA编辑技术，国际首次将RNA编辑应用于杜氏肌营养不良症（DMD）治疗。发表于Cell。3名患儿治疗后一年随访均有持续运动功能改善，其中一人实现"从不能走到能走2公里"的转变。DMD是X染色体隐性遗传的致死性肌肉疾病，患者通常在20岁前死于呼吸或心力衰竭。LEAPER技术治疗仅需静脉注射，无需干细胞移植或病毒载体基因替代。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.163.com/dy/article/KV7K7IBL052583KJ.html" target="_blank">网易</a>、Cell</div>
+</div><div class="card-img">💪<div class="source-label">DMD</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3><a href="http://www.wchscu.edu.cn/comprehensive/97295.html" target="_blank">华西医院XLRS基因治疗发表于NEJM：视力平均提升10.8个字母</a><span class="tag">NEJM</span></h3>
+<div class="summary">四川大学华西医院全球首个XLRS视网膜劈裂症基因治疗临床数据发表于《新英格兰医学杂志》。JWK002注射液（scAAV8-hRS1）治疗后12例患者视网膜结构恢复正常，最佳矫正视力平均提升10.8个字母数。XLRS是X连锁隐性遗传视网膜疾病，此前全球无有效治疗手段。成果被誉为"一次治疗、长期有效"的中国基因治疗里程碑。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="http://www.wchscu.edu.cn/comprehensive/97295.html" target="_blank">华西医院</a>、NEJM</div>
+</div><div class="card-img">👁️<div class="source-label">Retinal</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3><a href="https://www.bjmu.edu.cn/yjcg/14b929b217cf4ef491210312aa281a4c.htm" target="_blank">中国主导全球首个MET扩增胃癌精准治疗：赛沃替尼ORR 32.3%</a><span class="tag">Nature Medicine</span></h3>
+<div class="summary">北京大学肿瘤医院沈琳教授团队主导的全球首个MET扩增胃癌精准治疗II期研究，同步发表于Nature Medicine与ASCO 2026口头报告。赛沃替尼（高选择性MET小分子抑制剂）客观缓解率32.3%，疾病控制率63.1%，中位缓解持续9.7个月。MET扩增约占胃癌的4-8%，此前无获批靶向药。中国每年新发胃癌48万例，居全球首位。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.bjmu.edu.cn/yjcg/14b929b217cf4ef491210312aa281a4c.htm" target="_blank">北大医学部</a></div>
+</div><div class="card-img">🎯<div class="source-label">Gastric Cancer</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3><a href="https://health.ycwb.com/2026-06/10/content_54168324.htm" target="_blank">肺动脉高压治疗革命：索特西普上市，死亡风险降低84%</a></h3>
+<div class="summary">默沙东索特西普（欣瑞来®）6月8日正式在中国商业化上市——全球首个针对PAH核心病理机制的生物制剂。STELLAR研究显示：6分钟步行距离提升40.8米，死亡/住院/肺移植复合风险降低84%，全因死亡率降低51%。从源头逆转肺血管重构，告别单纯"扩血管"时代。中国PAH患者约500万-800万，特发性PAH中位生存期仅2.8年。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://health.ycwb.com/2026-06/10/content_54168324.htm" target="_blank">羊城晚报</a></div>
+</div><div class="card-img">❤️<div class="source-label">PAH</div></div></div>
+
+</div>
+
+<!-- 关节外科 -->
+<div class="section-label" id="ortho">关节外科</div>
+<div class="cards">
+
+<div class="card"><div class="rank">1</div>
+<div class="card-body">
+<h3><a href="https://www.163.com/dy/article/KUQHLFGL052583KJ.html" target="_blank">2026骨科十大前沿发布：AI髋关节诊断+肠-关节轴突破引领变革</a><span class="tag">焦点</span></h3>
+<div class="summary">6月6日，上海六院国家骨科医学中心发布年度十大前沿进展。华西医院"HIP-Net"AI系统仅凭X光片即可超90%准确率鉴别髋关节假体失效原因。湘雅医院揭示调控肠道代谢物可减缓骨关节炎进展——"肠-关节轴"从概念走向临床干预。北大三院通过术前MRI精准识别ACL重建术后高断裂风险患者并采取预防措施，大幅降低再损伤率。GLP-1药物（如Ozempic）通过肠-关节轴机制在骨关节炎治疗中取得突破。国家骨科医学中心主任马昕指出：中国骨科正从"一把刀"时代迈向"内外兼修"的全链条诊疗新格局。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://www.163.com/dy/article/KUQHLFGL052583KJ.html" target="_blank">网易</a>、上海六院</div>
+</div><div class="card-img">🦴<div class="source-label">Ortho Top 10</div></div></div>
+
+<div class="card"><div class="rank r2">2</div>
+<div class="card-body">
+<h3><a href="https://orthobuzz.jbjs.org/2026/06/11/whats-new-in-sports-medicine-2026/" target="_blank">JBJS年度更新：QTB成为ACL重建新金标准，优于BPTB和半腱肌腱</a><span class="tag">JBJS</span></h3>
+<div class="summary">贝叶斯网络荟萃分析（44项RCT，3,491例）显示带骨块股四头肌腱（QTB）在功能预后、膝关节稳定性和失败率上全面优于传统BPTB和半腱肌腱。LET与胫骨斜坡截骨术（SRO）降低ACL移植物负荷效果相当。I级RCT证实BMAC辅助半月板切除术1年内无额外获益。接触性运动员Bankart修复后再不稳率17% vs 非接触性8%。ATFL修复术后即刻负重效果不劣于石膏固定2周。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://orthobuzz.jbjs.org/2026/06/11/whats-new-in-sports-medicine-2026/" target="_blank">OrthoBuzz / JBJS</a></div>
+</div><div class="card-img">🦵<div class="source-label">JBJS</div></div></div>
+
+<div class="card"><div class="rank r3">3</div>
+<div class="card-body">
+<h3><a href="https://today.uconn.edu/2026/06/professor-sir-cato-t-laurencin-presents-groundbreaking-study-at-the-association-of-bone-and-joint-surgeons-annual-meeting/" target="_blank">"Light Sabre"仿生支架实现软骨再生并逆转OA：再生医学里程碑</a></h3>
+<div class="summary">UConn Laurencin教授在ABJS年会发布"Light Sabre"仿生支架系统——在兔骨关节炎模型中成功实现软骨再生并逆转骨关节炎病理。该技术模仿天然软骨的层次结构和力学性能，被认为是运动医学和关节外科领域的全新技术方向。若人体试验成功，将可能彻底改变数百万骨关节炎患者的治疗模式——从"换关节"转向"再生关节"。</div>
+<div class="meta">热度：★★★★★ · 来源：<a href="https://today.uconn.edu/2026/06/professor-sir-cato-t-laurencin-presents-groundbreaking-study-at-the-association-of-bone-and-joint-surgeons-annual-meeting/" target="_blank">UConn Today</a></div>
+</div><div class="card-img">🔬<div class="source-label">Regeneration</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">4</div>
+<div class="card-body">
+<h3>第22届IFOSMA大会（无锡）聚焦儿童运动损伤微创保发育技术</h3>
+<div class="summary">IFOSMA 2026(5月28-31日)设6个会场25个分论坛。上海儿童医院展示全关节镜下儿童距腓前韧带撕脱骨折复位固定、规避骺板的髌股内侧复合体重建等微创保发育技术。湘雅二院朱威宏教授展示"双袢环带袢钛板"原创技术在髌股韧带解剖重建中的应用。安庆一院3篇论文入选中华医学会运动医疗分会学术年会。中国-哥伦比亚运动医学交流会同期举办。</div>
+<div class="meta">热度：★★★★☆ · 来源：<a href="https://www.163.com/dy/article/KV302J7305269GV0.html" target="_blank">IFOSMA</a></div>
+</div><div class="card-img">👨‍⚕️<div class="source-label">IFOSMA</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">5</div>
+<div class="card-body">
+<h3>国家骨科医学中心搭建国家级数据库，医工结合打造智能康复机器人</h3>
+<div class="summary">上海六院联合北京积水潭医院打破数据孤岛，搭建国家级骨科临床数据库，利用AI大模型复盘真实临床数据。医工结合成果包括与安踏等企业联合研发矫形鞋垫、智能康复机器人等。国家骨科医学中心从"单点突破"走向"全链条创新"——覆盖药物、AI、康复、器械多元手段。骨科正从"经验医学"向"数据驱动的精准医学"转型。</div>
+<div class="meta">热度：★★★☆☆ · 来源：<a href="https://www.sohu.com/a/1032958087_121286085" target="_blank">搜狐</a></div>
+</div><div class="card-img">🤖<div class="source-label">Ortho AI</div></div></div>
+
+<div class="card"><div class="rank" style="background:#c4123099">6</div>
+<div class="card-body">
+<h3>JAAOS双切口ACL重建综述：AANA教育系列6月9日ACL专场</h3>
+<div class="summary">JAAOS 6月1日发表双切口ACL重建技术临床综述，系统评估其在初次和翻修重建中的效用。AANA持续教育系列6月9日ACL专场涵盖"修复至重建"、6月23日投掷肩专场。ICOSMAS国际骨科运动医学会议（6月8-9日，卢布尔雅那）涵盖ACL、髋关节镜、全关节置换。Arthrex新加坡高级课程（6月18-19日）提供半月板修复、全内ACL技术实操培训。</div>
+<div class="meta">热度：★★★☆☆ · 来源：JAAOS、AANA、<a href="https://engage.arthrex.com/Arthroscopy-Advancements-for-Sport-Medicine-June" target="_blank">Arthrex</a></div>
+</div><div class="card-img">📖<div class="source-label">Education</div></div></div>
+
+</div>
+
+</div>
+
+<footer>
+  <p>📰 每日热点报告 · 2026年6月12日 · 共 <span>128 条</span> 热点</p>
+  <p style="margin-top:8px;font-size:13px;color:var(--text3)">11个分类 · 按相对热度排序 · 来源为公开新闻报道和学术期刊</p>
+  <p style="margin-top:8px;font-size:11px;color:#aaa">⚠️ 本报告仅供信息参考，不构成任何建议。部分信息具有时效性，请以原始来源为准。</p>
+</footer>
+
+</body>
+</html>
